@@ -1,0 +1,7 @@
+[
+  {"price": 100, "name": "куртка", "category": "одежда"},
+  {"price": 300, "name": "книга", "category": "книги"},
+  {"price": 500, "name": "юбка", "category": "одежда"},
+  {"price": 1000, "name": "поп корн", "category": "еда"},
+  {"price": 5000, "name": "штаны", "category": "одежда"}
+]
